@@ -161,10 +161,10 @@ go_rules_dependencies()
 
 http_archive(
     name = "bazel_gazelle",
-    sha256 = "675114d8b433d0a9f54d81171833be96ebc4113115664b791e6f204d58e93446",
+    sha256 = "2f3768d1c257ee6802680397ffadd3d84bb7f0ee3a5944b9a810181ba76e52df",
     urls = [
-        "https://mirror.bazel.build/github.com/bazelbuild/bazel-gazelle/releases/download/v0.47.0/bazel-gazelle-v0.47.0.tar.gz",
-        "https://github.com/bazelbuild/bazel-gazelle/releases/download/v0.47.0/bazel-gazelle-v0.47.0.tar.gz",
+        "https://mirror.bazel.build/github.com/bazelbuild/bazel-gazelle/releases/download/v0.55.0/bazel-gazelle-v0.55.0.tar.gz",
+        "https://github.com/bazelbuild/bazel-gazelle/releases/download/v0.55.0/bazel-gazelle-v0.55.0.tar.gz",
     ],
 )
 
