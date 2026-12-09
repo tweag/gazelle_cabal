@@ -1,7 +1,11 @@
+github.com/bazel-contrib/bazel-gazelle/v2 v2.0.0-beta.1 h1:4bjLzZcQ+uRjn+oWxHUMq+3u78r8DV5jCKJANVixGn0=
+github.com/bazel-contrib/bazel-gazelle/v2 v2.0.0-beta.1/go.mod h1:B76PjnaM2KyUG8ypV/ePHHDmGbyUNZ2PCEdEQIJISQM=
 github.com/bazelbuild/bazel-gazelle v0.45.0 h1:ZfbDRyNppw0Sd42lXVX7ybar63MJofb58Yvl4SvbtYY=
 github.com/bazelbuild/bazel-gazelle v0.45.0/go.mod h1:XdBdWhrTc5x50CKzKXOcwrZWdLuX58IX1KcSaWPtEGo=
 github.com/bazelbuild/bazel-gazelle v0.50.0 h1:/QNWnew6d0y9afP+0uWiGFIApw+spvE5fdVdNjcpHg0=
 github.com/bazelbuild/bazel-gazelle v0.50.0/go.mod h1:qtev3UlNStnHm6TEBM0pkDgOc1wSMBcbD/3wktJL7i8=
+github.com/bazelbuild/bazel-gazelle v0.55.0 h1:kNnRvfGjigFEAzlSL4gMd50lu8e+Ak/G5rK0oFdMaeo=
+github.com/bazelbuild/bazel-gazelle v0.55.0/go.mod h1:LObDTE42Ox8QVaUgD5OARZUldp4rs77geSzsydmejAw=
 github.com/bazelbuild/buildtools v0.0.0-20250602201422-b1e23f1025b8 h1:Ao/uZcGyf1WZBh1eSLGG50c6geDWFjqAgjX8Rxvfmgc=
 github.com/bazelbuild/buildtools v0.0.0-20250602201422-b1e23f1025b8/go.mod h1:PLNUetjLa77TCCziPsz0EI8a6CUxgC+1jgmWv0H25tg=
 github.com/bazelbuild/buildtools v0.0.0-20250930140053-2eb4fccefb52 h1:njQAmjTv/YHRm/0Lfv9DXHFZ4MdT2IA/RKHTnqZkgDw=
